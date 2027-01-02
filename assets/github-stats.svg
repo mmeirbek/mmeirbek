@@ -209,16 +209,6 @@
 
             <rect
                 x="455"
-                y="108"
-                width="13"
-                height="35"
-                rx="4"
-                fill="#58A6FF"
-                opacity="0.96"
-            />
-            
-            <rect
-                x="476"
                 y="123"
                 width="13"
                 height="20"
@@ -228,7 +218,7 @@
             />
             
             <rect
-                x="497"
+                x="476"
                 y="136"
                 width="13"
                 height="7"
@@ -238,13 +228,23 @@
             />
             
             <rect
-                x="518"
+                x="497"
                 y="143"
                 width="13"
                 height="2"
                 rx="4"
                 fill="#58A6FF"
                 opacity="0.18"
+            />
+            
+            <rect
+                x="518"
+                y="138"
+                width="13"
+                height="5"
+                rx="4"
+                fill="#58A6FF"
+                opacity="0.36"
             />
             
             <rect
@@ -264,7 +264,7 @@
                 height="5"
                 rx="4"
                 fill="#58A6FF"
-                opacity="0.36"
+                opacity="0.42"
             />
             
             <rect
@@ -274,7 +274,7 @@
                 height="5"
                 rx="4"
                 fill="#58A6FF"
-                opacity="0.42"
+                opacity="0.39"
             />
             
             <rect
@@ -284,21 +284,11 @@
                 height="5"
                 rx="4"
                 fill="#58A6FF"
-                opacity="0.39"
-            />
-            
-            <rect
-                x="623"
-                y="138"
-                width="13"
-                height="5"
-                rx="4"
-                fill="#58A6FF"
                 opacity="0.38"
             />
             
             <rect
-                x="644"
+                x="623"
                 y="143"
                 width="13"
                 height="2"
@@ -308,7 +298,7 @@
             />
             
             <rect
-                x="665"
+                x="644"
                 y="138"
                 width="13"
                 height="5"
@@ -318,7 +308,7 @@
             />
             
             <rect
-                x="686"
+                x="665"
                 y="105"
                 width="13"
                 height="38"
@@ -328,7 +318,7 @@
             />
             
             <rect
-                x="707"
+                x="686"
                 y="143"
                 width="13"
                 height="2"
@@ -338,13 +328,23 @@
             />
             
             <rect
-                x="728"
+                x="707"
                 y="134"
                 width="13"
                 height="9"
                 rx="4"
                 fill="#58A6FF"
                 opacity="0.52"
+            />
+            
+            <rect
+                x="728"
+                y="143"
+                width="13"
+                height="2"
+                rx="4"
+                fill="#58A6FF"
+                opacity="0.18"
             />
             
             <rect
@@ -359,16 +359,6 @@
             
             <rect
                 x="770"
-                y="143"
-                width="13"
-                height="2"
-                rx="4"
-                fill="#58A6FF"
-                opacity="0.18"
-            />
-            
-            <rect
-                x="791"
                 y="132"
                 width="13"
                 height="11"
@@ -378,13 +368,23 @@
             />
             
             <rect
-                x="812"
+                x="791"
                 y="134"
                 width="13"
                 height="9"
                 rx="4"
                 fill="#58A6FF"
                 opacity="0.51"
+            />
+            
+            <rect
+                x="812"
+                y="143"
+                width="13"
+                height="2"
+                rx="4"
+                fill="#58A6FF"
+                opacity="0.18"
             />
             
             <rect
